@@ -1,4 +1,4 @@
-# Provisioning AWS Kinesis and Firehouse for Streaming Data Pipeline using Terraform
+# Provisioning AWS Kinesis and Firehose for Streaming Data Pipeline using Terraform
 > Create an AWS Kinesis Firehose delivery stream that receives streaming records, appends a newline delimiter after each one, and delivers batched data to an S3 bucket. The Firehose must securely access the S3 bucket by assuming an IAM role via STS, following the principle of least privilege.
 
 ## Architecture Components
