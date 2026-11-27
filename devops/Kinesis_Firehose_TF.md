@@ -9,7 +9,7 @@
 * `aws_kinesis_firehose_delivery_stream`: The core pipeline resource. Uses `extended_s3_configuration` for buffering and the `AppendDelimiterToRecord` processor for newline formatting
 
 ## High Level Diagram
-![FirehoseS3](./images/Firehose_S3_TF.png)
+![FirehoseS3](./images/FirehoseS3_TF.png)
 
 ## Terraform Sample of `main.tf` 
 ```hcl
