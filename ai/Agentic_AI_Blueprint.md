@@ -281,7 +281,7 @@ flowchart LR
     a -.SAML.-> q
 
 ```
-
+* Authentication ensures secure access for each user
 
 #### Step 7: Authorization
 
