@@ -3,7 +3,7 @@ The following repository is a collection of reference architectures for various 
 
 Docs marked *(draft)* are outlines with little or no content yet.
 
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 ## AI
 * [Bias Detection in Public Cloud](./ai/Bias_Testing_to_Public_Cloud.md)
