@@ -1,9 +1,14 @@
+
 # Sample Reference Architectures
 The following repository is a collection of reference architectures for various business use cases ranging from AI, Analytics to large-scale projects such as Migration and Security. Names of companies will be undisclosed for confidentiality and NDA compliance.
 
 Docs marked *(draft)* are outlines with little or no content yet.
 
+<div align="center">
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+</div>
 
 ## AI
 * [Bias Detection in Public Cloud](./ai/Bias_Testing_to_Public_Cloud.md)
