@@ -1,6 +1,9 @@
 # Architecting a proof-of-concept Generative AI enterprise knowledge assistant in AWS
 > A working version of an email bot and a voice bot which can identify the case category of the incoming enquiry, and for those cases that are identified to be simple and straightforward, a draft response with reference to the knowledge base is generated. The underlying models are continuously re-trained with reviews of the model outputs.
 
+[Link to Medium article](https://aws.plainenglish.io/how-we-built-a-genai-knowledge-assistant-in-aws-and-what-it-taught-us-about-going-to-production-d3d1f72cc27d)
+
+## Table of Contents
 1. [Problem Statement](#problem-statement)
 2. [Business Opportunity](#business-opportunity)
 3. [Solution](#solution)
@@ -39,7 +42,7 @@ The Customer Contact Centre Division is on a continuous transformational journey
 The integration of Amazon Lexv2 with Connect facilitates seamless delivery of these responses through voice communication channels.
 2. Email Bot 
 * Agents will have access to an intuitive interface enabling them to craft email responses tailored to specific scenarios, drawing from a comprehensive knowledge base. 
-This user-friendly web application will be hosted on `EndUser` VPC for seamless accessibility.
+This user-friendly web application will be hosted on `EndUser` VPC account for seamless accessibility.
 3. Generative AI Services 
 * The system boasts the flexibility to harness the power of our existing model, allowing for fine-tuning to accommodate diverse use cases, leveraging frontier LLMs such as Claude Sonnet.
 In addition to the resources outlined, any supplementary resources will be shared between existing [Enterprise Data Hub](/analytics/AWS_EnterpriseDataHub.md) use cases. Access controls will be implemented within these services. 

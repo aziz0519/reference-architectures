@@ -1,5 +1,9 @@
-# Building a Production Grade Agentic AI Blueprint (BFSI)
+# A Blueprint for Building a Production-Ready Agentic AI System in Banking Ops
 > Enabling a Agentic Banking application from demo to production at scale
+
+[Link to Medium article](https://azizbudiman.medium.com/from-prototype-to-enterprise-scale-an-11-step-blueprint-for-production-grade-agentic-ai-in-banking-41b17e31d427)
+
+## Table of Contents
 
 1. [Context](#context)
 2. [Problem Statement](#problem-statement)
@@ -375,16 +379,19 @@ flowchart TD
     D -.RAG for relevance.-> A
 ```
 ##### Types of Memory
-* Working Memory: Current session memory
-* Episodic Memory: Dated events and past chat history
-* Semantic Memory: Durable facts and user profile
-* Procedural Memory: Instructions and Skills
+* **Working Memory:** Current session memory
+* **Episodic Memory:** Dated events and past chat history
+* **Semantic Memory:** Durable facts and user profile
+* **Procedural Memory:** Instructions and Skills
 
 #### Step 10: PII Never Leaves the Bank
 ```mermaid
 flowchart LR
-    A["PII Redaction"]
+    A["PII and PCI Redaction"]
 ```
+* PII (Personal Identifiable Information) such as National ID, Email, Address
+* PCI such as credit card account number, expiration date and CVV codes
+
 #### Step 11: Agent Evaluation Suite
 ```mermaid
 flowchart LR
