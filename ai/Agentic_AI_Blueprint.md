@@ -129,9 +129,9 @@ flowchart LR
     c --> h
 
 ```
-* Accounts Agent - Check the balance of a customer CASA (Current or Savings Account)
-* Transactions Agent - Check the latest transactions of a customer e.g Date of Salary Credited
-* Service Agent - Update a customers's particulars e.g. change of address or contact number
+* **Accounts Agent** - Check the balance of a customer CASA (Current or Savings Account)
+* **Transactions Agent** - Check the latest transactions of a customer e.g Date of Salary Credited
+* **Service Agent** - Update a customers's particulars e.g. change of address or contact number
 
 #### Step 4: Who decides which agent answers?
 ```mermaid
@@ -397,6 +397,9 @@ flowchart LR
 flowchart LR
     A["Agent Eval Suite </br> RAGAS </br> DeepEval </br> LLM-as-a-Judge"]
 ```
+* RAGAS
+* DeepEval
+* LLM-as-a-Judge
 
 #### Step 12: AgentOps and LLMOps (Monitoring & Observability)
 ```mermaid
